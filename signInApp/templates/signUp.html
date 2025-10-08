@@ -1,0 +1,70 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignIn&SignUp</title>
+    <link rel="stylesheet" href="{% static 'css/signUp.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" 
+            crossorigin="anonymous" referrerpolicy="no-referrer" 
+        />
+
+  </head>
+
+  <body>
+    <div class="main-box">
+        <div class="container">
+            <div class="forms-container">
+                <div class="signin-signup">
+                    <form id="signUp" action="" class="sign-up-form" method="post">
+                        {% csrf_token %}
+                        <h2 class="title">Sign Up</h2>
+                        <div class="input-field">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Username" name="user" id="user"/>
+                        </div>
+                        <div class="input-field">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" name="email" id="email"/>
+                        </div>
+                        <div class="input-field">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" name="password" id="password"/>
+                        </div>
+                        <input type="submit" value="Sign Up" class="btn solid" />
+
+                        <p class="social-text">Or Sign up with social platforms</p>
+                        <div class="social-media">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="panels-container">
+                <div class="panel left-panel">
+                    <div class="content">
+                        <h3>New here?</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio minus natus est.</p>
+                        <button class="btn transparent" id="sign-up-btn"><a href="signIn/" style="color: white; text-decoration: none;" >Sign In</a></button>
+                    </div>
+                    <img src="{% static 'images/register.svg' %}" class="image" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+  </body>
+</html>

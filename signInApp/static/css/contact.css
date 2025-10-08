@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(28, 27, 27);
+}
+
+.main{
+    text-align: center;
+    text-decoration: underline;
+    font-size: 28px;
+    color: white;
+}

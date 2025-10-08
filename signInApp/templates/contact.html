@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block 'main' %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="{% static 'css/contact.css' %}">
+</head>
+<body>
+    
+    <div class="main">
+        <p>Contact Section</p>
+    </div>
+    <form action="" method="POST" id="contact" data-sb-form-api-token="API_TOKEN">
+        {% csrf_token %}
+        <div class="form-floating">
+            <input class="form-contact" name="name" id="name" type="text" placeholder="Enter your name..." data-sb-validations="required">
+            <label for="name">Name</label>
+        </div>
+        <div class="form-floating">
+            <input class="form-contact" name="email" id="email" type="email" placeholder="Enter your email..." data-sb-validations="required, email">
+            <label for="email">Email</label>
+        </div>
+        <div class="form-floating">
+            <input class="form-contact" name="phone" id="phone" type="tel" placeholder="Enter your Phone number..." data-sb-validations="required">
+            <label for="phone">Phone Number</label>
+            <div class="invalid-feedback" data-sb-feedback="phone:required"> Phone numbber is required!!</div>
+        </div>
+        <div class="form-floating">
+            <textarea class="form-contact" name="message" id="message" placeholder="Enter your message..." data-sb-validations="required" style="height: 12rem;" ></textarea>
+            <label for="message">Message</label>
+            <div class="invalid-feedback" data-sb-feedback="message:required"> Message is required!!</div>
+        </div>
+        <br/>
+        <button class="btn btn-primary text-uppercase" id="submitbutton" type="submit">Send</button>
+    </form>
+
+    {% endblock 'main' %}
+
+</body>
+</html>

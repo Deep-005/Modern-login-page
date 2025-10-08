@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/header.css' %}">
+</head>
+<body>
+
+        <header>
+            <nav class="nav" style="height: 10%;">
+                <i class="uil uil-bars navOpenBtn"></i>
+                <img src="{% static 'images/title.png' %}" alt="YoAnime" height="300%"/>
+                <ul class="nav-links">
+                    <i class="uil uil-times navCloseBtn"></i>
+                    <li><a href="index.html" id="home-nav-a">Home</a></li>
+                    <li><a href="#populars" id="popular-nav-a">Popular</a></li>
+                    <li><a href="#latest" id="latest-nav-a">Latest</a></li>
+                    <li><a href="#" id="azlist-nav-a">A-Z List</a></li>
+                    <li><a href="#about" id="about-nav-a">About Us</a></li>
+                    <li><a href="#contact" id="contact-nav-a">Contact Us</a></li>
+                </ul>
+                <i class="uil uil-search search-icon" id="searchIcon"></i>
+                <div class="search-box">
+                    <i class="uil uil-search search-icon"></i>
+                    <input id="search-anime" type="text" placeholder="Search here..." />
+                </div>
+            </nav>
+        </header>
+    
+        <script src="{% static 'js/header.js' %}"></script>
+
+</body>
+</html>

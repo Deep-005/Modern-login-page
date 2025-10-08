@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/footer.css' %}">
+</head>
+<body>
+
+        <footer>
+            <div class="footer-content">
+                <h3>YoAnime!!</h3>
+                <p>
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                    Culpa maiores, autem velit, reprehenderit amet numquam veniam odio explicabo aperiam,
+                     aspernatur repudiandae iusto provident vero recusandae ad laborum sunt in delectus!
+                </p>
+                <ul class="socials">
+                    <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                    <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa fa-google"></i></a></li>
+                    <li><a href="#"><i class="fa fa-youtube"></i></a></li>
+                    <li><a href="#"><i class="fa fa-linkedin-square"></i></a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>copyright &copy; <a href="#">yoanimeindia.in 2025</a>  </p>
+                    <div class="footer-menu">
+                        <span class="back-to-top"><i class="fa fa-arrow-up" onclick="topFunction()"></i></span>
+                    </div>
+            </div>
+
+        </footer>
+
+        <!-- Back to Top -->
+        <script>
+            function topFunction() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        </script>
+    
+</body>
+</html>
